@@ -57,7 +57,7 @@ A React-based salon application featuring appointment booking, product purchases
 ### 🌐 My Portfolio
 A personal portfolio website showcasing my projects, skills, and development work.
 
-**Tech:** HTML • CSS • JavaScript
+**Tech:** HTML • CSS • JavaScript • React js 
 
 ---
 
